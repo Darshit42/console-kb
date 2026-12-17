@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-16T17:21:29.555Z",
+  "lastUpdated": "2026-12-17T13:04:19.654Z",
   "projects": {
     "tokenetes/tokenetes": {
       "github-issues": {
@@ -569,6 +569,655 @@
       },
       "stackoverflow": {
         "lastSearched": "2026-12-16T17:14:54.875Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "langgenius/dify": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T12:56:14.233Z",
+        "processedIds": [
+          "gh:langgenius/dify#6019",
+          "gh:langgenius/dify#11415",
+          "gh:langgenius/dify#1542",
+          "gh:langgenius/dify#23981",
+          "gh:langgenius/dify#3471",
+          "gh:langgenius/dify#9168",
+          "gh:langgenius/dify#12354",
+          "gh:langgenius/dify#22718",
+          "gh:langgenius/dify#13738",
+          "gh:langgenius/dify#14086",
+          "gh:langgenius/dify#19778",
+          "gh:langgenius/dify#5575",
+          "gh:langgenius/dify#7504",
+          "gh:langgenius/dify#16349",
+          "gh:langgenius/dify#8180",
+          "gh:langgenius/dify#14565"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T12:56:16.844Z",
+        "processedIds": [],
+        "cursor": "Y3Vyc29yOnYyOpK0MjAyNS0xMC0xNVQwMjowNjowNVrOAIl9Ng=="
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T12:56:24.957Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T12:56:27.173Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "langflow-ai/langflow": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T12:56:31.192Z",
+        "processedIds": [
+          "gh:langflow-ai/langflow#2885",
+          "gh:langflow-ai/langflow#2822",
+          "gh:langflow-ai/langflow#7039",
+          "gh:langflow-ai/langflow#1432",
+          "gh:langflow-ai/langflow#12923",
+          "gh:langflow-ai/langflow#4572",
+          "gh:langflow-ai/langflow#3973",
+          "gh:langflow-ai/langflow#7962"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T12:56:32.962Z",
+        "processedIds": [],
+        "cursor": "Y3Vyc29yOnYyOpK0MjAyNC0xMi0xMlQxNzowODowNlrOAHOuCw=="
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T12:56:41.058Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T12:56:43.245Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "FlowiseAI/Flowise": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T12:56:45.336Z",
+        "processedIds": [
+          "gh:FlowiseAI/Flowise#4779",
+          "gh:FlowiseAI/Flowise#2501",
+          "gh:FlowiseAI/Flowise#4570",
+          "gh:FlowiseAI/Flowise#2383"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T12:56:48.938Z",
+        "processedIds": [],
+        "cursor": "Y3Vyc29yOnYyOpK0MjAyMy0wOS0xMVQxODo0NTo0NlrOAFWrkw=="
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T12:57:05.023Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T12:57:07.172Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "ClickHouse/ClickHouse": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T12:57:17.370Z",
+        "processedIds": [
+          "gh:ClickHouse/ClickHouse#7369",
+          "gh:ClickHouse/ClickHouse#235",
+          "gh:ClickHouse/ClickHouse#22222",
+          "gh:ClickHouse/ClickHouse#11",
+          "gh:ClickHouse/ClickHouse#53449",
+          "gh:ClickHouse/ClickHouse#49683",
+          "gh:ClickHouse/ClickHouse#1118",
+          "gh:ClickHouse/ClickHouse#4226",
+          "gh:ClickHouse/ClickHouse#2416",
+          "gh:ClickHouse/ClickHouse#32388",
+          "gh:ClickHouse/ClickHouse#39459",
+          "gh:ClickHouse/ClickHouse#18097",
+          "gh:ClickHouse/ClickHouse#23516",
+          "gh:ClickHouse/ClickHouse#69364",
+          "gh:ClickHouse/ClickHouse#36536",
+          "gh:ClickHouse/ClickHouse#56826",
+          "gh:ClickHouse/ClickHouse#8702"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T12:57:20.605Z",
+        "processedIds": [],
+        "cursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNS0wMlQwNjowNzo0MVrOAGJ9tQ=="
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T12:57:28.685Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T12:57:30.841Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "milvus-io/milvus": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T12:57:34.348Z",
+        "processedIds": [
+          "gh:milvus-io/milvus#7703",
+          "gh:milvus-io/milvus#20415",
+          "gh:milvus-io/milvus#6690"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T12:57:37.513Z",
+        "processedIds": [],
+        "cursor": "Y3Vyc29yOnYyOpK0MjAyNS0xMC0xN1QwMzoxMjoyOVrOAICskw=="
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T12:57:53.591Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T12:57:59.770Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "qdrant/qdrant": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T12:58:02.747Z",
+        "processedIds": [
+          "gh:qdrant/qdrant#3322",
+          "gh:qdrant/qdrant#804",
+          "gh:qdrant/qdrant#3321"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T12:58:06.597Z",
+        "processedIds": [],
+        "cursor": "Y3Vyc29yOnYyOpK0MjAyMy0xMi0yMVQyMjo0MToyMlrOAFtaGg=="
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T12:58:14.670Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T12:58:16.835Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "weaviate/weaviate": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T12:58:22.026Z",
+        "processedIds": [
+          "gh:weaviate/weaviate#3683",
+          "gh:weaviate/weaviate#3513",
+          "gh:weaviate/weaviate#2567",
+          "gh:weaviate/weaviate#2496",
+          "gh:weaviate/weaviate#2341",
+          "gh:weaviate/weaviate#2656"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T12:58:22.387Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T12:58:30.458Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T12:58:32.650Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "dragonflydb/dragonfly": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T12:58:37.030Z",
+        "processedIds": [
+          "gh:dragonflydb/dragonfly#2930",
+          "gh:dragonflydb/dragonfly#59",
+          "gh:dragonflydb/dragonfly#782",
+          "gh:dragonflydb/dragonfly#925",
+          "gh:dragonflydb/dragonfly#5432",
+          "gh:dragonflydb/dragonfly#57",
+          "gh:dragonflydb/dragonfly#1275"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T12:58:39.642Z",
+        "processedIds": [],
+        "cursor": "Y3Vyc29yOnYyOpK0MjAyMi0wNi0wNFQxNDozNzo0MVrOAD7cfg=="
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T12:58:55.706Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T12:58:57.866Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "valkey-io/valkey": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T12:59:02.276Z",
+        "processedIds": [
+          "gh:valkey-io/valkey#640",
+          "gh:valkey-io/valkey#92",
+          "gh:valkey-io/valkey#544",
+          "gh:valkey-io/valkey#1336",
+          "gh:valkey-io/valkey#3220",
+          "gh:valkey-io/valkey#3361",
+          "gh:valkey-io/valkey#79",
+          "gh:valkey-io/valkey#76",
+          "gh:valkey-io/valkey#2019",
+          "gh:valkey-io/valkey#23",
+          "gh:valkey-io/valkey#319",
+          "gh:valkey-io/valkey#561",
+          "gh:valkey-io/valkey#632",
+          "gh:valkey-io/valkey#939",
+          "gh:valkey-io/valkey#1866"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T12:59:04.904Z",
+        "processedIds": [],
+        "cursor": "Y3Vyc29yOnYyOpK0MjAyNC0xMC0wM1QxMDozNzoyNVrOAG5zOg=="
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T12:59:13.010Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T12:59:15.152Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "surrealdb/surrealdb": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T12:59:18.438Z",
+        "processedIds": [
+          "gh:surrealdb/surrealdb#2733",
+          "gh:surrealdb/surrealdb#1652",
+          "gh:surrealdb/surrealdb#2379",
+          "gh:surrealdb/surrealdb#4844",
+          "gh:surrealdb/surrealdb#1296",
+          "gh:surrealdb/surrealdb#2054",
+          "gh:surrealdb/surrealdb#1445",
+          "gh:surrealdb/surrealdb#2750",
+          "gh:surrealdb/surrealdb#1810"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T12:59:52.495Z",
+        "processedIds": [
+          "ghd:surrealdb/surrealdb/3705",
+          "ghd:surrealdb/surrealdb/1451",
+          "ghd:surrealdb/surrealdb/2863",
+          "ghd:surrealdb/surrealdb/1598",
+          "ghd:surrealdb/surrealdb/1463"
+        ],
+        "cursor": "Y3Vyc29yOnYyOpK0MjAyNi0wOS0zMFQwNTo1NDoxN1rOAEvEUw=="
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T13:00:08.588Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T13:00:14.816Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "redpanda-data/redpanda": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T13:00:16.007Z",
+        "processedIds": [
+          "gh:redpanda-data/redpanda#4149",
+          "gh:redpanda-data/redpanda#4811",
+          "gh:redpanda-data/redpanda#2166",
+          "gh:redpanda-data/redpanda#4046"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T13:00:16.985Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T13:00:25.081Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T13:00:27.259Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "nats-io/nats-server": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T13:00:32.431Z",
+        "processedIds": [
+          "gh:nats-io/nats-server#8350",
+          "gh:nats-io/nats-server#7760",
+          "gh:nats-io/nats-server#8733",
+          "gh:nats-io/nats-server#1556",
+          "gh:nats-io/nats-server#4121",
+          "gh:nats-io/nats-server#5394",
+          "gh:nats-io/nats-server#1921"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T13:00:36.009Z",
+        "processedIds": [],
+        "cursor": "Y3Vyc29yOnYyOpK0MjAyNC0wOC0yOVQwODowMDo0MVrOAGxzLw=="
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T13:00:44.084Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T13:00:46.241Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "Kong/kong": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T13:00:48.532Z",
+        "processedIds": [
+          "gh:Kong/kong#87",
+          "gh:Kong/kong#8541",
+          "gh:Kong/kong#7954",
+          "gh:Kong/kong#8259",
+          "gh:Kong/kong#14598",
+          "gh:Kong/kong#7377",
+          "gh:Kong/kong#2512",
+          "gh:Kong/kong#5869"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T13:00:51.563Z",
+        "processedIds": [],
+        "cursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNy0wNVQxMDo1MDozNlrOAGP6uw=="
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T13:01:07.646Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T13:01:09.787Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "apache/apisix": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T13:01:17.958Z",
+        "processedIds": [
+          "gh:apache/apisix#6580",
+          "gh:apache/apisix#9072",
+          "gh:apache/apisix#681",
+          "gh:apache/apisix#8772",
+          "gh:apache/apisix#6403",
+          "gh:apache/apisix#7164"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T13:01:21.773Z",
+        "processedIds": [],
+        "cursor": "Y3Vyc29yOnYyOpK0MjAyMi0xMS0yMlQwOTo0Njo0OFrOAEX8EA=="
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T13:01:29.919Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T13:01:32.099Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "traefik/traefik": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T13:01:43.308Z",
+        "processedIds": [
+          "gh:traefik/traefik#12253",
+          "gh:traefik/traefik#1336",
+          "gh:traefik/traefik#5853",
+          "gh:traefik/traefik#4202",
+          "gh:traefik/traefik#212",
+          "gh:traefik/traefik#4675",
+          "gh:traefik/traefik#4210",
+          "gh:traefik/traefik#8753",
+          "gh:traefik/traefik#4863",
+          "gh:traefik/traefik#5228",
+          "gh:traefik/traefik#10962",
+          "gh:traefik/traefik#7800",
+          "gh:traefik/traefik#6861",
+          "gh:traefik/traefik#6374",
+          "gh:traefik/traefik#2674",
+          "gh:traefik/traefik#6756",
+          "gh:traefik/traefik#7088",
+          "gh:traefik/traefik#12250",
+          "gh:traefik/traefik#6156",
+          "gh:traefik/traefik#2299"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T13:01:44.444Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T13:02:00.519Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T13:02:06.692Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "caddyserver/caddy": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T13:02:12.675Z",
+        "processedIds": [
+          "gh:caddyserver/caddy#4221",
+          "gh:caddyserver/caddy#3784",
+          "gh:caddyserver/caddy#3390",
+          "gh:caddyserver/caddy#3266",
+          "gh:caddyserver/caddy#3803",
+          "gh:caddyserver/caddy#4644",
+          "gh:caddyserver/caddy#5086",
+          "gh:caddyserver/caddy#7192",
+          "gh:caddyserver/caddy#3896",
+          "gh:caddyserver/caddy#4411",
+          "gh:caddyserver/caddy#6481",
+          "gh:caddyserver/caddy#7399",
+          "gh:caddyserver/caddy#1545",
+          "gh:caddyserver/caddy#2724",
+          "gh:caddyserver/caddy#3218",
+          "gh:caddyserver/caddy#3219",
+          "gh:caddyserver/caddy#5374",
+          "gh:caddyserver/caddy#2931"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T13:02:13.049Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T13:02:21.112Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T13:02:23.293Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "go-gitea/gitea": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T13:02:41.787Z",
+        "processedIds": [
+          "gh:go-gitea/gitea#13539",
+          "gh:go-gitea/gitea#23668",
+          "gh:go-gitea/gitea#3480",
+          "gh:go-gitea/gitea#2316",
+          "gh:go-gitea/gitea#639",
+          "gh:go-gitea/gitea#569",
+          "gh:go-gitea/gitea#7077",
+          "gh:go-gitea/gitea#6058",
+          "gh:go-gitea/gitea#14359",
+          "gh:go-gitea/gitea#4300",
+          "gh:go-gitea/gitea#13606",
+          "gh:go-gitea/gitea#14299",
+          "gh:go-gitea/gitea#2051",
+          "gh:go-gitea/gitea#880",
+          "gh:go-gitea/gitea#1395",
+          "gh:go-gitea/gitea#847",
+          "gh:go-gitea/gitea#23725",
+          "gh:go-gitea/gitea#27"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T13:02:42.153Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T13:02:50.257Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T13:02:52.420Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "woodpecker-ci/woodpecker": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T13:03:09.560Z",
+        "processedIds": [
+          "gh:woodpecker-ci/woodpecker#8",
+          "gh:woodpecker-ci/woodpecker#278",
+          "gh:woodpecker-ci/woodpecker#1077",
+          "gh:woodpecker-ci/woodpecker#1461",
+          "gh:woodpecker-ci/woodpecker#267",
+          "gh:woodpecker-ci/woodpecker#83",
+          "gh:woodpecker-ci/woodpecker#9",
+          "gh:woodpecker-ci/woodpecker#929",
+          "gh:woodpecker-ci/woodpecker#4337",
+          "gh:woodpecker-ci/woodpecker#2502",
+          "gh:woodpecker-ci/woodpecker#2875",
+          "gh:woodpecker-ci/woodpecker#3552",
+          "gh:woodpecker-ci/woodpecker#2763"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T13:03:12.236Z",
+        "processedIds": [],
+        "cursor": "Y3Vyc29yOnYyOpK0MjAyNC0wOC0xMlQwODozNjowOFrOAGcEUQ=="
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T13:03:28.311Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T13:03:30.462Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "harness/drone": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T13:03:31.185Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T13:03:31.550Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T13:03:39.610Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T13:03:41.760Z",
+        "processedIds": [],
+        "cursor": null
+      }
+    },
+    "SigNoz/signoz": {
+      "github-issues": {
+        "lastSearched": "2026-12-17T13:03:44.806Z",
+        "processedIds": [
+          "gh:SigNoz/signoz#357",
+          "gh:SigNoz/signoz#8478"
+        ],
+        "cursor": null
+      },
+      "github-discussions": {
+        "lastSearched": "2026-12-17T13:03:47.454Z",
+        "processedIds": [],
+        "cursor": "Y3Vyc29yOnYyOpK0MjAyMy0wNS0xMVQwNjo1MzozNlrOAE8ZIw=="
+      },
+      "reddit": {
+        "lastSearched": "2026-12-17T13:04:03.536Z",
+        "processedIds": [],
+        "cursor": null
+      },
+      "stackoverflow": {
+        "lastSearched": "2026-12-17T13:04:09.729Z",
         "processedIds": [],
         "cursor": null
       }
